@@ -1,0 +1,18 @@
+# Clinical datasets and local data directories (never commit patient data)
+data/
+*.csv
+*.csv.gz
+*.zip
+*.nii
+*.nii.gz
+*.dcm
+
+# Python & virtual environments
+__pycache__/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables & secrets
+.env
