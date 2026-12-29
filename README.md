@@ -42,6 +42,8 @@ This script:
 3. Downloads `mimic-iv-demo` v2.2 into `data/raw/`.
 4. Runs `python3 src/check_mimic.py` to locate `patients.csv.gz`, inspect its headers and first 3 rows, and verify the expected 100 patient rows.
 
+Then run `python3 src/cohort_summary.py` to print patient-level, admission-level, and joined cohort summary statistics using only the Python standard library.
+
 ## Dataset Citation
 
 If you use or build on this repository, please cite the original dataset:
